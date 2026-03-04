@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/avatar.svg";
+import myImg from "../../Assets/profile.png";
 import Tilt from "react-parallax-tilt";
 
 function Home2() {
@@ -13,38 +13,31 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              I am a <b className="purple">Software Engineering</b> graduate from Universiti Tun Hussein Onn Malaysia with a <b>CGPA of 3.79</b>.
               <br />
               <br />
-              I’m proficient in
+              I specialize in transforming complex ideas into reliable, scalable products, with a core focus on 
               <i>
-                <b className="purple">
-                  {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
-                </b>
+                <b className="purple"> Mobile and Web Application Development. </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
               <br />
               <br />
-              My key areas of interest include developing
+              My technical expertise centers on 
               <i>
-                <b className="purple">
-                  {" "}
-                  Web Applications, Blockchain Solutions,{" "}
-                </b>
+                <b className="purple"> Flutter, React Native, and .NET MAUI </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
-              <br />
-              <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
+              for mobile solutions, complemented by a strong backend foundation in 
               <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
+                <b className="purple"> Node.js, Express, Java, and ASP.NET Core MVC. </b>
               </i>
+              <br />
+              <br />
+              Having successfully delivered technical solutions and optimized reports for clients like 
+              <b className="purple"> Alliance Bank </b>and <b className="purple"> Affin Bank</b>, I am proficient in using 
+              <i>
+                <b className="purple"> SQL, Firebase, and Git </b>
+              </i>
+              to bridge robust backend logic with intuitive user experiences.
             </p>
           </Col>
           <Col md={4} className="myAvtar">
